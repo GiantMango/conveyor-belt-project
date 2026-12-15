@@ -2,6 +2,8 @@
 
 A UVic MECH 458 team project that used an ATmega2560 to sort aluminum, steel, white plastic, and black plastic into four bins on an existing lab conveyor. I designed the control sequence, wrote and programmed the embedded C firmware in Microchip Studio (Atmel Studio), and drew the system schematic in KiCad.
 
+**[Watch the conveyor demo on YouTube](https://www.youtube.com/watch?v=seTcwsVcCvs)**
+
 ## How it works
 
 1. **Classify and queue.** As each part passed the optical sensor, the firmware sampled its reflectivity through the ADC. It used the lowest reading and calibrated thresholds to classify the part, then stored the result in a linked-list queue so multiple parts could be in transit.
